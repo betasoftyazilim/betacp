@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T05:37:52+00:00",
+    "generated": "2026-12-20T05:40:00+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -315,10 +315,10 @@
             "name": "CoinGate",
             "category": "Payment",
             "folder": "Coingate",
-            "version": "1.0.0",
-            "zip": "dist/coingate-1.0.0.zip",
-            "sha256": "75122d3895adcb3293e3960fddcdbc70a80124227420dce582d8e784e9053665",
-            "size": 7437,
+            "version": "1.1.0",
+            "zip": "dist/coingate-1.1.0.zip",
+            "sha256": "5d4c48ecfbf84f6e8035576da352471257c0b333bff78aecc1f6e2852bfac465",
+            "size": 10065,
             "standard": false
         },
         {
@@ -326,10 +326,10 @@
             "name": "Garanti BBVA Sanal POS",
             "category": "Payment",
             "folder": "GarantiBbvaPos",
-            "version": "1.0.0",
-            "zip": "dist/garanti-bbva-pos-1.0.0.zip",
-            "sha256": "297ebe14dd97ce31b6fbd1058cb492848a2bb819ca0ab6b1a62cd546b7e40917",
-            "size": 7752,
+            "version": "1.1.0",
+            "zip": "dist/garanti-bbva-pos-1.1.0.zip",
+            "sha256": "ccec584dba86f5204562cb2c1666297e5e206b3fe9508a049c03a467c4a5d4ae",
+            "size": 13378,
             "standard": false
         },
         {
