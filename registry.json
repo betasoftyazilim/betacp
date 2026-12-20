@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T07:51:50+00:00",
+    "generated": "2026-12-20T07:52:19+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -909,10 +909,10 @@
             "name": "CyberPanel",
             "category": "Servers",
             "folder": "Cyberpanel",
-            "version": "1.0.0",
-            "zip": "dist/cyberpanel-1.0.0.zip",
-            "sha256": "48ee26ff14971aa478df345045786a21b1a457c454980a38304d0a93444e5621",
-            "size": 7515,
+            "version": "1.1.0",
+            "zip": "dist/cyberpanel-1.1.0.zip",
+            "sha256": "978bd72e42ee7912bbbbb39d228dd463b19969d845b26cd09e1c17a4038cc2a9",
+            "size": 9050,
             "standard": false
         },
         {
