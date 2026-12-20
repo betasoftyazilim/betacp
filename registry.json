@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T05:08:21+00:00",
+    "generated": "2026-12-20T05:12:03+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -271,10 +271,10 @@
             "name": "Authorize.Net",
             "category": "Payment",
             "folder": "AuthorizeNet",
-            "version": "1.0.0",
-            "zip": "dist/authorize-net-1.0.0.zip",
-            "sha256": "b451941e20cb1b7186ab888c3c60ed42ca891874c4bdd507aaa131f1fd315a5c",
-            "size": 7556,
+            "version": "1.1.0",
+            "zip": "dist/authorize-net-1.1.0.zip",
+            "sha256": "e8c9409f9e7cca5cc366b039e414f258569b9e17ce38a3b24614ae847200e41b",
+            "size": 13418,
             "standard": false
         },
         {
