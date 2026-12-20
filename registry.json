@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T06:37:45+00:00",
+    "generated": "2026-12-20T07:07:15+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -1074,10 +1074,10 @@
             "name": "Netgsm",
             "category": "Sms",
             "folder": "Netgsm",
-            "version": "1.0.0",
-            "zip": "dist/netgsm-1.0.0.zip",
-            "sha256": "b5ceb45a0bcfc2b20db613ad144165062b30d4f75c01c6c2daafa1121378e38c",
-            "size": 7295,
+            "version": "1.1.0",
+            "zip": "dist/netgsm-1.1.0.zip",
+            "sha256": "0adbb4f022499d7acb171d34eb3bdf4f299794e7359e98dac9b6972a6a071335",
+            "size": 8531,
             "standard": true
         },
         {

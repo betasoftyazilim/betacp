@@ -128,7 +128,7 @@ Müşteriye ve yöneticiye SMS bildirimi gönderir.
 | Modül | Açıklama | Sürüm | Durum | İndir |
 |---|---|---|---|---|
 | **İleti Merkezi** | İleti Merkezi ile müşteri ve yönetici SMS bildirimleri gönderir. | 2.0.0 | Standart · Hazır | [ileti-merkezi-2.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/ileti-merkezi-2.0.0.zip) |
-| **Netgsm** | Netgsm ile müşteri ve yönetici SMS bildirimleri gönderir. | 1.0.0 | Standart · Hazır | [netgsm-1.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/netgsm-1.0.0.zip) |
+| **Netgsm** | Netgsm ile müşteri ve yönetici SMS bildirimleri gönderir. | 1.1.0 | Standart · Hazır | [netgsm-1.1.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/netgsm-1.1.0.zip) |
 
 ## E-Posta Modülleri
 
