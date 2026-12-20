@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T05:42:13+00:00",
+    "generated": "2026-12-20T06:30:38+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -689,10 +689,10 @@
             "name": "GoDaddy",
             "category": "Registrars",
             "folder": "Godaddy",
-            "version": "1.0.0",
-            "zip": "dist/godaddy-1.0.0.zip",
-            "sha256": "86476ae41d8fc9bc4451f831a1eeb9fd7324a6ebfce0566e8605a871598990be",
-            "size": 7427,
+            "version": "1.1.0",
+            "zip": "dist/godaddy-1.1.0.zip",
+            "sha256": "bc3c3a3b2759b06b595ca0862ff1b09ad45444a1aa88591be6f26c42ab44c9f6",
+            "size": 11437,
             "standard": false
         },
         {
