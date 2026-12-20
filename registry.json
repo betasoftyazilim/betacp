@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T07:07:15+00:00",
+    "generated": "2026-12-20T07:48:47+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -884,13 +884,13 @@
         },
         {
             "slug": "cpanel",
-            "name": "cPanel / WHM",
+            "name": "cPanel & WHM",
             "category": "Servers",
             "folder": "Cpanel",
-            "version": "2.0.0",
-            "zip": "dist/cpanel-2.0.0.zip",
-            "sha256": "24335cc6222526e938dd581e0f08e02dc09cc33b65cbaa5307db595b41ddf5ae",
-            "size": 8571,
+            "version": "1.1.0",
+            "zip": "dist/cpanel-1.1.0.zip",
+            "sha256": "5b0d4633bf649e95b3b87ab10060b9bf2be5ef2db7656686658e09033ede1af5",
+            "size": 9072,
             "standard": true
         },
         {
