@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T05:23:26+00:00",
+    "generated": "2026-12-20T05:25:14+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -359,10 +359,10 @@
             "name": "Mollie",
             "category": "Payment",
             "folder": "Mollie",
-            "version": "1.0.0",
-            "zip": "dist/mollie-1.0.0.zip",
-            "sha256": "46bdab3eed205e2e06915143c6b87f63eee3a6dcbc0115d70b8904a2b74aee45",
-            "size": 7377,
+            "version": "1.1.0",
+            "zip": "dist/mollie-1.1.0.zip",
+            "sha256": "a6f59a0c382f5aa2e39d6e207ed171b2a5144df3ba80396955dd4856b56a03dd",
+            "size": 10483,
             "standard": false
         },
         {
