@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T07:48:47+00:00",
+    "generated": "2026-12-20T07:50:34+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -986,10 +986,10 @@
             "name": "Plesk",
             "category": "Servers",
             "folder": "Plesk",
-            "version": "1.0.0",
-            "zip": "dist/plesk-1.0.0.zip",
-            "sha256": "74209f5e4f9b5e9c45fb124ba788274a34af34d2d9ed0ab971ed94936bb1c354",
-            "size": 7140,
+            "version": "1.1.0",
+            "zip": "dist/plesk-1.1.0.zip",
+            "sha256": "674f9cc5157b31bbebefa8c35264551bec56c982323f77e62a3170dd97d1c757",
+            "size": 10046,
             "standard": true
         },
         {
