@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T07:52:19+00:00",
+    "generated": "2026-12-20T07:52:53+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -895,13 +895,13 @@
         },
         {
             "slug": "cwp",
-            "name": "CWP (Control Web Panel)",
+            "name": "CentOS Web Panel",
             "category": "Servers",
             "folder": "Cwp",
-            "version": "1.0.0",
-            "zip": "dist/cwp-1.0.0.zip",
-            "sha256": "b32f13a107d35b8e79730376a302ef4088de129ac65f3aa9945d3cd87e839d10",
-            "size": 7624,
+            "version": "1.1.0",
+            "zip": "dist/cwp-1.1.0.zip",
+            "sha256": "ddc34467af2fe99afd8cc4b1283b551fd71bdf9201c76726b9b7093445c2e6c4",
+            "size": 9124,
             "standard": false
         },
         {
