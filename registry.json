@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T05:19:45+00:00",
+    "generated": "2026-12-20T05:21:29+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -458,10 +458,10 @@
             "name": "Shopier",
             "category": "Payment",
             "folder": "Shopier",
-            "version": "1.0.0",
-            "zip": "dist/shopier-1.0.0.zip",
-            "sha256": "fcab0dff7e167bef9570f982cd89a69fb5942db100881f9115bbb1f692c6e0c5",
-            "size": 7400,
+            "version": "1.1.0",
+            "zip": "dist/shopier-1.1.0.zip",
+            "sha256": "524d4e4260708e5b5838b5a85fc2364808faed796696eeb2b554700aa86e169d",
+            "size": 11420,
             "standard": false
         },
         {
