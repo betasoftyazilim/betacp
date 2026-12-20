@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T07:58:21+00:00",
+    "generated": "2026-12-20T07:59:22+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -1016,13 +1016,13 @@
         },
         {
             "slug": "solusvm",
-            "name": "SolusVM 2",
+            "name": "SolusVM",
             "category": "Servers",
             "folder": "SolusVm",
-            "version": "2.0.1",
-            "zip": "dist/solusvm-2.0.1.zip",
-            "sha256": "1589a9d561ff398f2748639a3346d2b00870e4771690e6f4fbcc2a9febb79692",
-            "size": 7427,
+            "version": "1.1.0",
+            "zip": "dist/solusvm-1.1.0.zip",
+            "sha256": "907bc7c970138ef4a1c363822758b0db0d0d6dc00abfa609ae6971c0253a540c",
+            "size": 9688,
             "standard": false
         },
         {
