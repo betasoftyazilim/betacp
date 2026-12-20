@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T06:32:33+00:00",
+    "generated": "2026-12-20T06:34:22+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -920,10 +920,10 @@
             "name": "DirectAdmin",
             "category": "Servers",
             "folder": "DirectAdmin",
-            "version": "1.0.0",
-            "zip": "dist/directadmin-1.0.0.zip",
-            "sha256": "120e2a0ef66afc473601465ea17716bc6b3800fc2b27f7a257446bab31284e20",
-            "size": 7115,
+            "version": "1.1.0",
+            "zip": "dist/directadmin-1.1.0.zip",
+            "sha256": "1dfec8910fa6f6128003f7d183dbb724bb80800c4e282c09ce62b9c028eabd8c",
+            "size": 9364,
             "standard": true
         },
         {
