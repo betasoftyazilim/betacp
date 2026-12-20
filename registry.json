@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T07:52:53+00:00",
+    "generated": "2026-12-20T07:54:13+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -865,10 +865,10 @@
             "name": "aaPanel",
             "category": "Servers",
             "folder": "Aapanel",
-            "version": "1.0.0",
-            "zip": "dist/aapanel-1.0.0.zip",
-            "sha256": "d88c3b15827bf60cd28fd2e92e0869e42fc87bfd18f3389d5d5be9efec7fc3ad",
-            "size": 7449,
+            "version": "1.1.0",
+            "zip": "dist/aapanel-1.1.0.zip",
+            "sha256": "d2a3b19b2abaa3f4127c526cf5ae9bf6deb48a998db7b8d30f4587831603e51d",
+            "size": 9315,
             "standard": false
         },
         {

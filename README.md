@@ -102,7 +102,7 @@ Hosting kontrol panelleri ile sanallaştırma/dedicated sunucu altyapılarında 
 
 | Modül | Açıklama | Sürüm | Durum | İndir |
 |---|---|---|---|---|
-| **aaPanel** | aaPanel sunucusunda hosting hesabı açma, askıya alma, devam ettirme ve silme işlemlerini siparişe bağlı olarak otomatik yapar. | 1.0.0 | Hazırlanıyor | [aapanel-1.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/aapanel-1.0.0.zip) |
+| **aaPanel** | aaPanel üzerinde hesap ve web sitesi açma, askıya alma, açma, silme, paket ve şifre değiştirme. | 1.1.0 | Yazıldı (denenmedi) | [aapanel-1.1.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/aapanel-1.1.0.zip) |
 | **CentOS Web Panel** | CentOS Web Panel (CWP) üzerinde hesap açma, askıya alma, açma, silme, paket ve şifre değiştirme. | 1.1.0 | Yazıldı (denenmedi) | [cwp-1.1.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/cwp-1.1.0.zip) |
 | **CloudPanel** | CloudPanel sunucusunda hosting hesabı açma, askıya alma, devam ettirme ve silme işlemlerini siparişe bağlı olarak otomatik yapar. | 1.0.0 | Hazırlanıyor | [cloudpanel-1.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/cloudpanel-1.0.0.zip) |
 | **cPanel & WHM** | cPanel/WHM üzerinde hosting hesabı açma, askıya alma, açma, silme, paket ve şifre değiştirme (WHM API 1). | 1.1.0 | Standart · Hazır | [cpanel-1.1.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/cpanel-1.1.0.zip) |
