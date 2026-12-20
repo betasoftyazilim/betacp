@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T05:41:36+00:00",
+    "generated": "2026-12-20T05:42:13+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -392,10 +392,10 @@
             "name": "Paddle",
             "category": "Payment",
             "folder": "Paddle",
-            "version": "1.0.0",
-            "zip": "dist/paddle-1.0.0.zip",
-            "sha256": "f86291089ec3fed40268f6968d8dc12f9a37e5c52da154d0ec0cbe58c64c44c4",
-            "size": 7368,
+            "version": "1.1.0",
+            "zip": "dist/paddle-1.1.0.zip",
+            "sha256": "7719a9d26815c554a93052d8f1d048176ca9eee2877abf4f437e985eba6cc3ca",
+            "size": 11304,
             "standard": false
         },
         {
