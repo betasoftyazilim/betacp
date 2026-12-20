@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T05:21:29+00:00",
+    "generated": "2026-12-20T05:23:26+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -425,10 +425,10 @@
             "name": "PayPal",
             "category": "Payment",
             "folder": "Paypal",
-            "version": "1.0.0",
-            "zip": "dist/paypal-1.0.0.zip",
-            "sha256": "d70dfb6ab88b77624d9bc906f221ff5cb609d063a913b57dd4cafe7f58e44453",
-            "size": 7402,
+            "version": "1.1.0",
+            "zip": "dist/paypal-1.1.0.zip",
+            "sha256": "83d758778c8e1105176828659e86f5433fc77c62e98772c95578ba4f88003c44",
+            "size": 12116,
             "standard": false
         },
         {
