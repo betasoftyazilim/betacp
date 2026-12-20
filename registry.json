@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T05:40:00+00:00",
+    "generated": "2026-12-20T05:41:36+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -370,10 +370,10 @@
             "name": "NOWPayments",
             "category": "Payment",
             "folder": "Nowpayments",
-            "version": "1.0.0",
-            "zip": "dist/nowpayments-1.0.0.zip",
-            "sha256": "c0cadd3e82155472a9d7806f26548d85304306f022461d810c6d10cddee97a53",
-            "size": 7487,
+            "version": "1.1.0",
+            "zip": "dist/nowpayments-1.1.0.zip",
+            "sha256": "8efa66f649bb35f20d263c513b7f5457f212a30ec290c89d09a2d615fa3034c1",
+            "size": 10420,
             "standard": false
         },
         {
