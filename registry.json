@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T07:56:57+00:00",
+    "generated": "2026-12-20T07:58:21+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -207,8 +207,8 @@
             "folder": "IpPool",
             "version": "1.4.0",
             "zip": "dist/ip-pool-1.4.0.zip",
-            "sha256": "bd5a6f895fd2b2fd8832ab4f5bc7f1b1a96a86c765eb40cf711f31bd50f2a9cd",
-            "size": 7685,
+            "sha256": "758386dbd7507809ddcff8da8382ddb8ec8ca67b034eca421952dd3e57cfc92e",
+            "size": 7615,
             "standard": false
         },
         {
@@ -218,8 +218,8 @@
             "folder": "NetboxIpam",
             "version": "1.1.0",
             "zip": "dist/netbox-ipam-1.1.0.zip",
-            "sha256": "23ee27c7f29f37205f19f3273fe3c99e96416e1269967fc6ceec68a610dc8f6a",
-            "size": 7521,
+            "sha256": "7da43f4300f6571f4b49ba3666b32b0c611f880ff85acc0a4fde2485e8cdecbe",
+            "size": 7451,
             "standard": false
         },
         {
@@ -229,8 +229,8 @@
             "folder": "PowerdnsRdns",
             "version": "1.2.3",
             "zip": "dist/powerdns-rdns-1.2.3.zip",
-            "sha256": "2454b2bda423ce73a8938e9cf33a7a0b2b80efb2e36e3189a0607a10d3529575",
-            "size": 7627,
+            "sha256": "f9279e618ce0662fc14aee81270bfe136aef94cd54a1f5a21e34bdd86f8c78c2",
+            "size": 7529,
             "standard": false
         },
         {
@@ -922,8 +922,8 @@
             "folder": "DellIdrac",
             "version": "1.4.2",
             "zip": "dist/dell-idrac-1.4.2.zip",
-            "sha256": "e8ed296c96d7ab1798a70a11a2f14a43332276d3ca84fa67b8aa37b14c43f21b",
-            "size": 7748,
+            "sha256": "e8778b2b2cb66479521a7f5628996cd55ed4427ad48a76c56fcae27401eff5ed",
+            "size": 7658,
             "standard": false
         },
         {
@@ -1010,8 +1010,8 @@
             "folder": "ProxmoxVeDatacenter",
             "version": "2.1.0",
             "zip": "dist/proxmox-ve-datacenter-2.1.0.zip",
-            "sha256": "72bc8a13ca888c7cb749acd9a36d0e3fec771af99c2c85f2a3ac660217677801",
-            "size": 7731,
+            "sha256": "e96c0d1f408e6f0c052d0eebce9d98757c066f08035dd0ceb11c47a2577bb36e",
+            "size": 7626,
             "standard": false
         },
         {
@@ -1021,8 +1021,8 @@
             "folder": "SolusVm",
             "version": "2.0.1",
             "zip": "dist/solusvm-2.0.1.zip",
-            "sha256": "c8d91e66e7c36696565463f7c3d745abae83da3985cbf40fffe8c55efbddb06d",
-            "size": 7504,
+            "sha256": "1589a9d561ff398f2748639a3346d2b00870e4771690e6f4fbcc2a9febb79692",
+            "size": 7427,
             "standard": false
         },
         {
@@ -1142,8 +1142,8 @@
             "folder": "RemoteBackup",
             "version": "1.4.0",
             "zip": "dist/remote-backup-1.4.0.zip",
-            "sha256": "9c11b38afee0eb533b369af43a758ea220fc6ddc41a6e4f86268ad7c4680c46a",
-            "size": 7672,
+            "sha256": "e131d15c09d30a322957b3f2edee59f87d16979c1d0864b2e4844c7c959569e5",
+            "size": 7609,
             "standard": false
         },
         {
