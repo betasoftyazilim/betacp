@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T07:54:13+00:00",
+    "generated": "2026-12-20T07:55:12+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -939,13 +939,13 @@
         },
         {
             "slug": "fastpanel",
-            "name": "FastPanel",
+            "name": "FASTPANEL",
             "category": "Servers",
             "folder": "Fastpanel",
-            "version": "1.0.0",
-            "zip": "dist/fastpanel-1.0.0.zip",
-            "sha256": "8c4f1cc4c547b06ce3ca6aea599e788e62034685adcd7dac01f09fc42d27c6a4",
-            "size": 7497,
+            "version": "1.1.0",
+            "zip": "dist/fastpanel-1.1.0.zip",
+            "sha256": "4f25cf87cbd315c15a9dc8f7b18e6c548f0a39a3bbbd606cc512b70ed32d8838",
+            "size": 9496,
             "standard": false
         },
         {
