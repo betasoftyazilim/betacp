@@ -13,7 +13,7 @@
 
 Aşağıdaki bağlantılardan paketi elle de indirebilirsiniz (`.zip`). Elle indirdiğiniz paketi panelden **Modül Yükle** ile yükleyin.
 
-> **Durum sütunu:** *Hazır* = bağlayıcı yüklü, ayar girilip etkinleştirilebilir; *Hazırlanıyor* = paket yapısı hazır, sağlayıcı bağlayıcısı henüz yazılmadı (etkinleştirilemez). **Standart** = BetaCP ile birlikte hazır gelir.
+> **Durum sütunu:** *Hazır* = bağlayıcı yazıldı ve sahte-API testinden geçti (gerçek sağlayıcı hesabıyla henüz denenmedi); *Hazırlanıyor* = bağlayıcı henüz yazılmadı (etkinleştirilemez). **Standart** = BetaCP ile birlikte hazır gelir.
 
 ## İçindekiler
 - [Ödeme Modülleri](#ödeme-modülleri) (27)
