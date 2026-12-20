@@ -3,7 +3,7 @@
 **[BetaCP](https://www.betacp.com)** — Bulut, Hosting ve Otomasyon Platformu. NVMe hosting, bulut VDS, dedicated sunucu, alan adı, SSL ve otomatik lisans yönetimini tek panelden sunar. Bu depo, BetaCP yönetim panelinden kurulan **modüllerin resmi kataloğudur**.
 
 - Web sitesi: https://www.betacp.com
-- Modül sayısı: **105** (sürümler `registry.json` içinde tutulur)
+- Modül sayısı: **106** (sürümler `registry.json` içinde tutulur)
 
 ## Nasıl kurulur?
 
@@ -20,7 +20,7 @@ Aşağıdaki bağlantılardan paketi elle de indirebilirsiniz (`.zip`). Elle ind
 - [Alan Adı (Registrar) Modülleri](#alan-adı-registrar-modülleri) (22)
 - [Sunucu ve Panel Modülleri](#sunucu-ve-panel-modülleri) (18)
 - [SMS Modülleri](#sms-modülleri) (2)
-- [E-Posta Modülleri](#e-posta-modülleri) (1)
+- [E-Posta Modülleri](#e-posta-modülleri) (2)
 - [Captcha Modülleri](#captcha-modülleri) (2)
 - [Kur Modülleri](#kur-modülleri) (2)
 - [Sahtekârlık Denetimi](#sahtekârlık-denetimi) (1)
@@ -136,6 +136,7 @@ Sistem e-postalarının gönderim altyapısı.
 
 | Modül | Açıklama | Sürüm | Durum | İndir |
 |---|---|---|---|---|
+| **SendGrid** | SendGrid Web API v3 ile BetaCP e-posta kuyruğunu gönderir (SMTP yerine). | 1.1.0 | Hazır | [sendgrid-1.1.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/sendgrid-1.1.0.zip) |
 | **SMTP** | SMTP ile sistem e-postalarını gönderir. | 1.0.0 | Standart · Hazırlanıyor | [smtp-1.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/smtp-1.0.0.zip) |
 
 ## Captcha Modülleri

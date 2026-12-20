@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T06:34:22+00:00",
+    "generated": "2026-12-20T06:37:45+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -231,6 +231,17 @@
             "zip": "dist/powerdns-rdns-1.2.3.zip",
             "sha256": "2454b2bda423ce73a8938e9cf33a7a0b2b80efb2e36e3189a0607a10d3529575",
             "size": 7627,
+            "standard": false
+        },
+        {
+            "slug": "sendgrid",
+            "name": "SendGrid",
+            "category": "Mail",
+            "folder": "Sendgrid",
+            "version": "1.1.0",
+            "zip": "dist/sendgrid-1.1.0.zip",
+            "sha256": "9227e6f848e6b846287cd57ab46bed874fc3ffa9c4df2fbba6fb5b9618c7c14b",
+            "size": 8045,
             "standard": false
         },
         {
