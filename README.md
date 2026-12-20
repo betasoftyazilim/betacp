@@ -40,7 +40,7 @@ Faturaların online tahsilatı: sanal POS, ödeme geçidi, havale ve kripto öde
 | Modül | Açıklama | Sürüm | Durum | İndir |
 |---|---|---|---|---|
 | **2Checkout (Verifone)** | 2Checkout (Verifone) ödeme geçidi üzerinden müşteri faturalarının online tahsilatını sağlar. | 1.0.0 | Hazırlanıyor | [two-checkout-1.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/two-checkout-1.0.0.zip) |
-| **Adyen** | Adyen ödeme geçidi üzerinden müşteri faturalarının online tahsilatını sağlar. | 1.0.0 | Hazırlanıyor | [adyen-1.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/adyen-1.0.0.zip) |
+| **Adyen** | Adyen Ödeme Bağlantısı ile kart ve yerel ödeme yöntemlerinde tahsilat; HMAC imzalı webhook ve iade. | 1.1.0 | Hazır | [adyen-1.1.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/adyen-1.1.0.zip) |
 | **Akbank Sanal POS** | Akbank Sanal POS ile kredi/banka kartı (3D Secure) tahsilatı yapar; ödeme sonucu faturaya otomatik işlenir. | 1.0.0 | Hazırlanıyor | [akbank-pos-1.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/akbank-pos-1.0.0.zip) |
 | **Authorize.Net** | Authorize.Net ödeme geçidi üzerinden müşteri faturalarının online tahsilatını sağlar. | 1.0.0 | Hazırlanıyor | [authorize-net-1.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/authorize-net-1.0.0.zip) |
 | **Braintree** | Braintree ödeme geçidi üzerinden müşteri faturalarının online tahsilatını sağlar. | 1.0.0 | Hazırlanıyor | [braintree-1.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/braintree-1.0.0.zip) |

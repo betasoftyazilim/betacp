@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T04:56:14+00:00",
+    "generated": "2026-12-20T05:03:57+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -249,10 +249,10 @@
             "name": "Adyen",
             "category": "Payment",
             "folder": "Adyen",
-            "version": "1.0.0",
-            "zip": "dist/adyen-1.0.0.zip",
-            "sha256": "7c92afa3dc535c1f182400b8a04d6d70001535bf2b627645bdc4da175f92e638",
-            "size": 7394,
+            "version": "1.1.0",
+            "zip": "dist/adyen-1.1.0.zip",
+            "sha256": "db5cff0928a21336c13a73743fbd87838603d834252d1798833b8a6bb2f02226",
+            "size": 13015,
             "standard": false
         },
         {
