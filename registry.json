@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T05:12:03+00:00",
+    "generated": "2026-12-20T05:19:45+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -337,10 +337,10 @@
             "name": "İş Bankası Sanal POS",
             "category": "Payment",
             "folder": "IsbankPos",
-            "version": "1.0.0",
-            "zip": "dist/isbank-pos-1.0.0.zip",
-            "sha256": "44d1c319e1c3f3f27fefbf907607c965aa75dae43dc71f9d6e05a48ad90f91d7",
-            "size": 7713,
+            "version": "1.1.0",
+            "zip": "dist/isbank-pos-1.1.0.zip",
+            "sha256": "c97a9761bedaa71b40f2e61aaf0af148b8c96a1c4fc269bde369b3a88e631b1c",
+            "size": 13448,
             "standard": false
         },
         {
@@ -447,10 +447,10 @@
             "name": "QNB Finansbank Nestpay",
             "category": "Payment",
             "folder": "QnbNestpay",
-            "version": "1.0.0",
-            "zip": "dist/qnb-nestpay-1.0.0.zip",
-            "sha256": "e8c7783a8cbc46425e7adb805f59d56d38d0ee03c134e91712b04dc04aaf6e8f",
-            "size": 7673,
+            "version": "1.1.0",
+            "zip": "dist/qnb-nestpay-1.1.0.zip",
+            "sha256": "a7e6b2f83f645a67fdbb668bebb61d1d79bdc03ea02c4dd1474df3393ebf301d",
+            "size": 13403,
             "standard": false
         },
         {
@@ -535,10 +535,10 @@
             "name": "Ziraat / Halkbank 3D POS",
             "category": "Payment",
             "folder": "ZiraatHalkbank3dPos",
-            "version": "1.0.0",
-            "zip": "dist/ziraat-halkbank-3d-pos-1.0.0.zip",
-            "sha256": "a2bf91abdd1fc5cb87f501df2163fcb9f042fcb227f63c1868f8999304f0739e",
-            "size": 7827,
+            "version": "1.1.0",
+            "zip": "dist/ziraat-halkbank-3d-pos-1.1.0.zip",
+            "sha256": "249d62df050804add687603df91177c72b7c83fa896c3efa78a490b14b6415f1",
+            "size": 13683,
             "standard": false
         },
         {
