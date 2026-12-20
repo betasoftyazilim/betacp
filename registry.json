@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T07:56:06+00:00",
+    "generated": "2026-12-20T07:56:57+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -961,13 +961,13 @@
         },
         {
             "slug": "hetzner",
-            "name": "Hetzner Robot / Cloud",
+            "name": "Hetzner Cloud",
             "category": "Servers",
             "folder": "Hetzner",
-            "version": "1.3.5",
-            "zip": "dist/hetzner-1.3.5.zip",
-            "sha256": "6671481db7e6b56949d62f6e11ae6e220813aef52d77f151fd31e97ce60da711",
-            "size": 7594,
+            "version": "1.1.0",
+            "zip": "dist/hetzner-1.1.0.zip",
+            "sha256": "92611a3567fe7c6b44ee8e5d859b722cbc7aec4b7b1f238ecb09c98ac392a447",
+            "size": 9005,
             "standard": false
         },
         {
