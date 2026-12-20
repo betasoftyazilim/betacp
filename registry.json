@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T07:59:22+00:00",
+    "generated": "2026-12-20T07:59:46+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -735,8 +735,8 @@
             "folder": "Namecheap",
             "version": "1.1.0",
             "zip": "dist/namecheap-1.1.0.zip",
-            "sha256": "3e8ac2c657ec9df7971674ef503e1f431bd3ee24d2e52db83d4846f55ecaf314",
-            "size": 11714,
+            "sha256": "42fc2afc7a2fb20f20127b466765e5eea7f65aebd48aefafef81bdf0e2231ea3",
+            "size": 11747,
             "standard": false
         },
         {
