@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T05:03:57+00:00",
+    "generated": "2026-12-20T05:08:21+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -260,10 +260,10 @@
             "name": "Akbank Sanal POS",
             "category": "Payment",
             "folder": "AkbankPos",
-            "version": "1.0.0",
-            "zip": "dist/akbank-pos-1.0.0.zip",
-            "sha256": "6619ab572bf3715efa0c253d386328b4fc93b05d905107d6d62d528d6aa971a1",
-            "size": 7595,
+            "version": "1.1.0",
+            "zip": "dist/akbank-pos-1.1.0.zip",
+            "sha256": "57d0b274fadde18bd3f30a30ee515abfd85f4318bfb33b0f5750cc22541786dc",
+            "size": 13492,
             "standard": false
         },
         {
