@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T05:25:14+00:00",
+    "generated": "2026-12-20T05:26:33+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -480,10 +480,10 @@
             "name": "Square",
             "category": "Payment",
             "folder": "Square",
-            "version": "1.0.0",
-            "zip": "dist/square-1.0.0.zip",
-            "sha256": "848795c122390cbe1a446dc1526701599804d77fa60280db5d9bdc771c73f5f5",
-            "size": 7396,
+            "version": "1.1.0",
+            "zip": "dist/square-1.1.0.zip",
+            "sha256": "0461588cda69da1b2e9ecd9a3873278a01bf32f4c53e32522f250a209641938b",
+            "size": 11507,
             "standard": false
         },
         {
