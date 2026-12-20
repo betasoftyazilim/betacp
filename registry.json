@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T06:30:38+00:00",
+    "generated": "2026-12-20T06:32:33+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -722,10 +722,10 @@
             "name": "Namecheap",
             "category": "Registrars",
             "folder": "Namecheap",
-            "version": "1.0.0",
-            "zip": "dist/namecheap-1.0.0.zip",
-            "sha256": "41510f5ea8435ca4c40b45871b638da9e733fe64f47cff66437a457a504726b0",
-            "size": 7434,
+            "version": "1.1.0",
+            "zip": "dist/namecheap-1.1.0.zip",
+            "sha256": "3e8ac2c657ec9df7971674ef503e1f431bd3ee24d2e52db83d4846f55ecaf314",
+            "size": 11714,
             "standard": false
         },
         {
