@@ -1,106 +1,7 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T08:00:21+00:00",
+    "generated": "2026-12-20T08:02:19+00:00",
     "modules": [
-        {
-            "slug": "cloud-backup",
-            "name": "Bulut Yedekleme Bağlayıcı",
-            "category": "Addons",
-            "folder": "CloudBackup",
-            "version": "1.3.0",
-            "zip": "dist/cloud-backup-1.3.0.zip",
-            "sha256": "efdd7bd6ca668d5dffd5ae37b36b45f34b6d8eaea19c04ce57b3be4cfbe1b115",
-            "size": 7739,
-            "standard": false
-        },
-        {
-            "slug": "edevlet-auth",
-            "name": "e-Devlet Kimlik Doğrulama",
-            "category": "Addons",
-            "folder": "EDevletAuth",
-            "version": "1.0.0",
-            "zip": "dist/edevlet-auth-1.0.0.zip",
-            "sha256": "2bcd2d3c87e24de01bff6463bb4a325fec667d9d17c9f4e5d6d215c446734087",
-            "size": 9191,
-            "standard": false
-        },
-        {
-            "slug": "einvoice",
-            "name": "e-Fatura / e-Arşiv",
-            "category": "Addons",
-            "folder": "Einvoice",
-            "version": "1.0.0",
-            "zip": "dist/einvoice-1.0.0.zip",
-            "sha256": "130a5aaa79426b27ee03bd58fc12c799b339dba9ab72ac2b2b305f2ce9251640",
-            "size": 7318,
-            "standard": false
-        },
-        {
-            "slug": "google-analytics",
-            "name": "Google Analytics Köprü",
-            "category": "Addons",
-            "folder": "GoogleAnalytics",
-            "version": "1.0.4",
-            "zip": "dist/google-analytics-1.0.4.zip",
-            "sha256": "257a536b4240299b5d57759e9448e71c8012a1fbc6f1ef0907de298bd144fbc5",
-            "size": 7706,
-            "standard": false
-        },
-        {
-            "slug": "license-manager",
-            "name": "Lisans Yönetimi",
-            "category": "Addons",
-            "folder": "LicenseManager",
-            "version": "1.0.0",
-            "zip": "dist/license-manager-1.0.0.zip",
-            "sha256": "a46a5826303359e21f50d818cc6dafef9baf41bf40c2ead937904df2487d0824",
-            "size": 7691,
-            "standard": false
-        },
-        {
-            "slug": "parasut",
-            "name": "Paraşüt",
-            "category": "Addons",
-            "folder": "Parasut",
-            "version": "1.0.0",
-            "zip": "dist/parasut-1.0.0.zip",
-            "sha256": "72491e77e4b794d8e7bcbe3f793ca7aa9e80c9bfbf66d767d518fda5e5ecef3b",
-            "size": 7463,
-            "standard": false
-        },
-        {
-            "slug": "telegram-alerts",
-            "name": "Telegram Yönetici Uyarı",
-            "category": "Addons",
-            "folder": "TelegramAlerts",
-            "version": "1.1.2",
-            "zip": "dist/telegram-alerts-1.1.2.zip",
-            "sha256": "cad7c65bf634034807dcea1f01608bacf36bcb228ee0c6878000a11f19ec325e",
-            "size": 7697,
-            "standard": false
-        },
-        {
-            "slug": "uyumsoft-api",
-            "name": "UyumSoft API",
-            "category": "Addons",
-            "folder": "UyumsoftApi",
-            "version": "1.0.0",
-            "zip": "dist/uyumsoft-api-1.0.0.zip",
-            "sha256": "9bd584f368d3c6df2ee23f48f5f901c94c050ff62565e817d4cf5276b0eda102",
-            "size": 7572,
-            "standard": false
-        },
-        {
-            "slug": "whatsapp",
-            "name": "WhatsApp Bildirimleri",
-            "category": "Addons",
-            "folder": "WhatsApp",
-            "version": "1.0.0",
-            "zip": "dist/whatsapp-1.0.0.zip",
-            "sha256": "6c532dba79e44048a5a0abbb50820399a06ed1dd1fb9cfd665a4288a1b0b24e3",
-            "size": 7327,
-            "standard": false
-        },
         {
             "slug": "totp",
             "name": "TOTP 2FA",
@@ -155,83 +56,6 @@
             "sha256": "b7188dd41f1fd2580e705477c026c72bb4b5ccbba61671a49b710fe04b0c3817",
             "size": 7454,
             "standard": true
-        },
-        {
-            "slug": "maxmind",
-            "name": "MaxMind minFraud",
-            "category": "Fraud",
-            "folder": "MaxMind",
-            "version": "1.0.0",
-            "zip": "dist/maxmind-1.0.0.zip",
-            "sha256": "e177ab6f832eec7f4cf5962bc784909fefb8f15691ee34a8add80239290c2d47",
-            "size": 7167,
-            "standard": false
-        },
-        {
-            "slug": "csv-import",
-            "name": "CSV İçe Aktarım",
-            "category": "Imports",
-            "folder": "CsvImport",
-            "version": "1.0.0",
-            "zip": "dist/csv-import-1.0.0.zip",
-            "sha256": "2c81f97f97f39e9b3aad81114f36a02924efd595dca7ad16b73a134c0e4441cb",
-            "size": 7357,
-            "standard": false
-        },
-        {
-            "slug": "cloudflare-dns",
-            "name": "Cloudflare DNS & WAF",
-            "category": "Ip",
-            "folder": "CloudflareDns",
-            "version": "1.7.0",
-            "zip": "dist/cloudflare-dns-1.7.0.zip",
-            "sha256": "465940f4a21eae426b34f2752331c1e99159bf93038f8ac02d9d3533a016bcea",
-            "size": 7623,
-            "standard": false
-        },
-        {
-            "slug": "geoip",
-            "name": "GeoIP Lookup",
-            "category": "Ip",
-            "folder": "GeoIp",
-            "version": "1.0.0",
-            "zip": "dist/geoip-1.0.0.zip",
-            "sha256": "6440aae9fefddc0e2d092b755f98cdc600e28095568eed81ce53fccd4eb44b33",
-            "size": 7361,
-            "standard": false
-        },
-        {
-            "slug": "ip-pool",
-            "name": "IPv4 / IPv6 Havuz Yöneticisi",
-            "category": "Ip",
-            "folder": "IpPool",
-            "version": "1.4.0",
-            "zip": "dist/ip-pool-1.4.0.zip",
-            "sha256": "758386dbd7507809ddcff8da8382ddb8ec8ca67b034eca421952dd3e57cfc92e",
-            "size": 7615,
-            "standard": false
-        },
-        {
-            "slug": "netbox-ipam",
-            "name": "NetBox IPAM",
-            "category": "Ip",
-            "folder": "NetboxIpam",
-            "version": "1.1.0",
-            "zip": "dist/netbox-ipam-1.1.0.zip",
-            "sha256": "7da43f4300f6571f4b49ba3666b32b0c611f880ff85acc0a4fde2485e8cdecbe",
-            "size": 7451,
-            "standard": false
-        },
-        {
-            "slug": "powerdns-rdns",
-            "name": "PowerDNS rDNS (PTR)",
-            "category": "Ip",
-            "folder": "PowerdnsRdns",
-            "version": "1.2.3",
-            "zip": "dist/powerdns-rdns-1.2.3.zip",
-            "sha256": "f9279e618ce0662fc14aee81270bfe136aef94cd54a1f5a21e34bdd86f8c78c2",
-            "size": 7529,
-            "standard": false
         },
         {
             "slug": "sendgrid",
@@ -298,17 +122,6 @@
             "sha256": "0579684e9abbc5d412b747f0127fff564116f30354428a6231de84a23e820545",
             "size": 6994,
             "standard": true
-        },
-        {
-            "slug": "braintree",
-            "name": "Braintree",
-            "category": "Payment",
-            "folder": "Braintree",
-            "version": "1.0.0",
-            "zip": "dist/braintree-1.0.0.zip",
-            "sha256": "9d1b6434e65a23e202d323e8960755a8629ce76c6d5bc939716a2046b6d6bee8",
-            "size": 7437,
-            "standard": false
         },
         {
             "slug": "coinbase-commerce",
@@ -388,17 +201,6 @@
             "standard": false
         },
         {
-            "slug": "ozan-business",
-            "name": "Ozan Business",
-            "category": "Payment",
-            "folder": "OzanBusiness",
-            "version": "1.0.0",
-            "zip": "dist/ozan-business-1.0.0.zip",
-            "sha256": "c54ae4b6685bb9e175e4dc8004aa50ef89032c115d202360650b1427a154ac5c",
-            "size": 7528,
-            "standard": false
-        },
-        {
             "slug": "paddle",
             "name": "Paddle",
             "category": "Payment",
@@ -407,28 +209,6 @@
             "zip": "dist/paddle-1.1.0.zip",
             "sha256": "7719a9d26815c554a93052d8f1d048176ca9eee2877abf4f437e985eba6cc3ca",
             "size": 11304,
-            "standard": false
-        },
-        {
-            "slug": "parampos",
-            "name": "ParamPOS",
-            "category": "Payment",
-            "folder": "Parampos",
-            "version": "1.0.0",
-            "zip": "dist/parampos-1.0.0.zip",
-            "sha256": "02ef51f23a7d4cb1b66669f4cc99f8fe05acc8d8d26feaa0e13f0deec959ac63",
-            "size": 7525,
-            "standard": false
-        },
-        {
-            "slug": "paynet",
-            "name": "Paynet",
-            "category": "Payment",
-            "folder": "Paynet",
-            "version": "1.0.0",
-            "zip": "dist/paynet-1.0.0.zip",
-            "sha256": "b88bcc37c5cda266f40084a03cc5806f2239ca7eaac299af6eb5831eeb706b43",
-            "size": 7374,
             "standard": false
         },
         {
@@ -476,17 +256,6 @@
             "standard": false
         },
         {
-            "slug": "sipay",
-            "name": "Sipay",
-            "category": "Payment",
-            "folder": "Sipay",
-            "version": "1.0.0",
-            "zip": "dist/sipay-1.0.0.zip",
-            "sha256": "c0266e815e3b2d9ba0dc5ad094a5588508d129e0f884372d14fb94e182caacd5",
-            "size": 7395,
-            "standard": false
-        },
-        {
             "slug": "square",
             "name": "Square",
             "category": "Payment",
@@ -509,39 +278,6 @@
             "standard": true
         },
         {
-            "slug": "two-checkout",
-            "name": "2Checkout (Verifone)",
-            "category": "Payment",
-            "folder": "TwoCheckout",
-            "version": "1.0.0",
-            "zip": "dist/two-checkout-1.0.0.zip",
-            "sha256": "40bbd6e1c6d353c40cc04db3dc85c0eeb639874f00486ba8c5f6335b7ee87f80",
-            "size": 7642,
-            "standard": false
-        },
-        {
-            "slug": "wise-business",
-            "name": "Wise Business",
-            "category": "Payment",
-            "folder": "WiseBusiness",
-            "version": "1.0.0",
-            "zip": "dist/wise-business-1.0.0.zip",
-            "sha256": "7707075791d4b0c7eb57ea08375c8d0c0875a718c9f1f1cd10e312aef3c657d2",
-            "size": 7529,
-            "standard": false
-        },
-        {
-            "slug": "yapi-kredi-posnet",
-            "name": "Yapı Kredi Posnet",
-            "category": "Payment",
-            "folder": "YapiKrediPosnet",
-            "version": "1.0.0",
-            "zip": "dist/yapi-kredi-posnet-1.0.0.zip",
-            "sha256": "10bdb7ee861713143eb261cd2813249965df656bf6d80fe898cfd0963ddb8e7b",
-            "size": 7698,
-            "standard": false
-        },
-        {
             "slug": "ziraat-halkbank-3d-pos",
             "name": "Ziraat / Halkbank 3D POS",
             "category": "Payment",
@@ -550,149 +286,6 @@
             "zip": "dist/ziraat-halkbank-3d-pos-1.1.0.zip",
             "sha256": "249d62df050804add687603df91177c72b7c83fa896c3efa78a490b14b6415f1",
             "size": 13683,
-            "standard": false
-        },
-        {
-            "slug": "email-pipe",
-            "name": "E-Posta Pipe",
-            "category": "Pipe",
-            "folder": "EmailPipe",
-            "version": "1.0.0",
-            "zip": "dist/email-pipe-1.0.0.zip",
-            "sha256": "c3163d972795318e78281eb4c80aea0cbaa1b0112b573eac0b5d41ada6059ac1",
-            "size": 7235,
-            "standard": false
-        },
-        {
-            "slug": "digicert-certcentral",
-            "name": "DigiCert CertCentral",
-            "category": "Product",
-            "folder": "DigicertCertcentral",
-            "version": "1.3.0",
-            "zip": "dist/digicert-certcentral-1.3.0.zip",
-            "sha256": "c7b80a7d8dba69779a0d5f777f4f1874f7a803ff5cd941fc05077c9982722106",
-            "size": 7651,
-            "standard": false
-        },
-        {
-            "slug": "globalsign-ssl",
-            "name": "GlobalSign SSL",
-            "category": "Product",
-            "folder": "GlobalsignSsl",
-            "version": "1.2.0",
-            "zip": "dist/globalsign-ssl-1.2.0.zip",
-            "sha256": "409d037cf1940e72c4cd7fcbe4d6e142afd4c1d13d7ba992f42d9ab7760092e6",
-            "size": 7586,
-            "standard": false
-        },
-        {
-            "slug": "sectigo-ssl",
-            "name": "Sectigo SSL",
-            "category": "Product",
-            "folder": "SectigoSsl",
-            "version": "1.6.1",
-            "zip": "dist/sectigo-ssl-1.6.1.zip",
-            "sha256": "5c56e3cfa707288136d77fb4e7feffb162478eecbc5d6906fa64308a4fa23f46",
-            "size": 7494,
-            "standard": false
-        },
-        {
-            "slug": "ssl-provider",
-            "name": "SSL Sağlayıcı",
-            "category": "Product",
-            "folder": "SslProvider",
-            "version": "1.0.0",
-            "zip": "dist/ssl-provider-1.0.0.zip",
-            "sha256": "1518ba26365b58e1fd61c05eab6a0a99b8c13402a6ce4a6170a9d5d03fcd46ef",
-            "size": 7368,
-            "standard": false
-        },
-        {
-            "slug": "zerossl",
-            "name": "ZeroSSL",
-            "category": "Product",
-            "folder": "Zerossl",
-            "version": "1.1.4",
-            "zip": "dist/zerossl-1.1.4.zip",
-            "sha256": "6e733b126d714cfc78238d042a3e24e31388fcdd23a8577e70d7ff464c600079",
-            "size": 7427,
-            "standard": false
-        },
-        {
-            "slug": "cloudflare-registrar",
-            "name": "Cloudflare Registrar",
-            "category": "Registrars",
-            "folder": "CloudflareRegistrar",
-            "version": "1.0.0",
-            "zip": "dist/cloudflare-registrar-1.0.0.zip",
-            "sha256": "8305f86e29c0af2cae4708a75cb56a4d97001a3f6b39993e2cc8ed5b88a1fa93",
-            "size": 7574,
-            "standard": false
-        },
-        {
-            "slug": "domainnameapi",
-            "name": "DomainNameAPI",
-            "category": "Registrars",
-            "folder": "Domainnameapi",
-            "version": "1.0.0",
-            "zip": "dist/domainnameapi-1.0.0.zip",
-            "sha256": "e15f45e51e273e806def45ce116de73ada1a734c620d3d01b6d3fa43f6bceb06",
-            "size": 7536,
-            "standard": false
-        },
-        {
-            "slug": "dynadot",
-            "name": "Dynadot",
-            "category": "Registrars",
-            "folder": "Dynadot",
-            "version": "1.0.0",
-            "zip": "dist/dynadot-1.0.0.zip",
-            "sha256": "730e720bcd993ae3098896c078c87245dddfc2576c4aa8db991c8c813cf774b9",
-            "size": 7402,
-            "standard": false
-        },
-        {
-            "slug": "enom",
-            "name": "Enom",
-            "category": "Registrars",
-            "folder": "Enom",
-            "version": "1.0.0",
-            "zip": "dist/enom-1.0.0.zip",
-            "sha256": "7f533df56e92b15a7ddc49dbd0d18ff05e2071723d5e0b6584b3bde9b04c5ec6",
-            "size": 7366,
-            "standard": false
-        },
-        {
-            "slug": "eurodns",
-            "name": "EuroDNS",
-            "category": "Registrars",
-            "folder": "Eurodns",
-            "version": "1.0.0",
-            "zip": "dist/eurodns-1.0.0.zip",
-            "sha256": "6addfece344d69d67203e7d0f6f49e79cb5ba91fb5c09acd7049523667f6f1aa",
-            "size": 7448,
-            "standard": false
-        },
-        {
-            "slug": "gandi",
-            "name": "Gandi",
-            "category": "Registrars",
-            "folder": "Gandi",
-            "version": "1.0.0",
-            "zip": "dist/gandi-1.0.0.zip",
-            "sha256": "c216533eb3184fabd8a6515604c3ca301b18675c67dd55256857e8722c57f778",
-            "size": 7362,
-            "standard": false
-        },
-        {
-            "slug": "global-registrar",
-            "name": "Global Registrar",
-            "category": "Registrars",
-            "folder": "GlobalRegistrar",
-            "version": "1.0.0",
-            "zip": "dist/global-registrar-1.0.0.zip",
-            "sha256": "5e3a5d6f06072e01b36212f861edbe0c3387d76958fbbeecd6aef6a28dcc010d",
-            "size": 7527,
             "standard": false
         },
         {
@@ -707,28 +300,6 @@
             "standard": false
         },
         {
-            "slug": "internet-bs",
-            "name": "Internet.bs",
-            "category": "Registrars",
-            "folder": "InternetBs",
-            "version": "1.0.0",
-            "zip": "dist/internet-bs-1.0.0.zip",
-            "sha256": "7422945f88d09dec818f3f55633feff8e6c1af1fbd961dd7ce0a3fcf404aa917",
-            "size": 7455,
-            "standard": false
-        },
-        {
-            "slug": "metunic",
-            "name": "Metunic",
-            "category": "Registrars",
-            "folder": "Metunic",
-            "version": "1.0.0",
-            "zip": "dist/metunic-1.0.0.zip",
-            "sha256": "d9cd8cc9735ba8af3bf1e7286afbe0acdfedb5c2b7aa1be9f1f732596c3bc4ec",
-            "size": 7392,
-            "standard": false
-        },
-        {
             "slug": "namecheap",
             "name": "Namecheap",
             "category": "Registrars",
@@ -740,127 +311,6 @@
             "standard": false
         },
         {
-            "slug": "namesilo",
-            "name": "NameSilo",
-            "category": "Registrars",
-            "folder": "Namesilo",
-            "version": "1.0.0",
-            "zip": "dist/namesilo-1.0.0.zip",
-            "sha256": "889bf70e2ae45fabca453fd681871581eec58cef945a00eb50e20e25027242b1",
-            "size": 7438,
-            "standard": false
-        },
-        {
-            "slug": "netim",
-            "name": "Netim",
-            "category": "Registrars",
-            "folder": "Netim",
-            "version": "1.0.0",
-            "zip": "dist/netim-1.0.0.zip",
-            "sha256": "05e8a4bc210c72d5be500474343e3fd0fbfffa390791f6d1ad1199a995041f5a",
-            "size": 7361,
-            "standard": false
-        },
-        {
-            "slug": "onlinenic",
-            "name": "OnlineNIC",
-            "category": "Registrars",
-            "folder": "Onlinenic",
-            "version": "1.0.0",
-            "zip": "dist/onlinenic-1.0.0.zip",
-            "sha256": "0f84d8e4c21f14941231081ff0bbdce6ce5f01743fa501c715fe45c114569f34",
-            "size": 7469,
-            "standard": false
-        },
-        {
-            "slug": "openprovider",
-            "name": "Openprovider",
-            "category": "Registrars",
-            "folder": "Openprovider",
-            "version": "1.0.0",
-            "zip": "dist/openprovider-1.0.0.zip",
-            "sha256": "f64c80d701655c99c1b81e83e215dfa7e3698813d987a14ee9f817d2caa2ec34",
-            "size": 7469,
-            "standard": false
-        },
-        {
-            "slug": "opensrs",
-            "name": "OpenSRS",
-            "category": "Registrars",
-            "folder": "Opensrs",
-            "version": "1.0.0",
-            "zip": "dist/opensrs-1.0.0.zip",
-            "sha256": "d98394208a8f68f7f92809426ad225070158d88e25a91718e60d137ba6bfcf37",
-            "size": 7456,
-            "standard": false
-        },
-        {
-            "slug": "ovhcloud",
-            "name": "OVHcloud",
-            "category": "Registrars",
-            "folder": "Ovhcloud",
-            "version": "1.0.0",
-            "zip": "dist/ovhcloud-1.0.0.zip",
-            "sha256": "431f97a7ba3060566e2d31ec3b2fc3a7d4cc1df47499727955cb08bf28e3d6ea",
-            "size": 7465,
-            "standard": false
-        },
-        {
-            "slug": "porkbun",
-            "name": "Porkbun",
-            "category": "Registrars",
-            "folder": "Porkbun",
-            "version": "1.0.0",
-            "zip": "dist/porkbun-1.0.0.zip",
-            "sha256": "dca51af031cf27067c3a9c827fcb5f9fa0e620e20d039b4caeacc67fc35b9cc6",
-            "size": 7412,
-            "standard": false
-        },
-        {
-            "slug": "resellerclub",
-            "name": "ResellerClub",
-            "category": "Registrars",
-            "folder": "Resellerclub",
-            "version": "1.0.0",
-            "zip": "dist/resellerclub-1.0.0.zip",
-            "sha256": "7ca614c1418fb6db3a984f39ecf469e799b67fd3981d0587c9c5569dc13c650c",
-            "size": 7564,
-            "standard": false
-        },
-        {
-            "slug": "spaceship",
-            "name": "Spaceship",
-            "category": "Registrars",
-            "folder": "Spaceship",
-            "version": "1.0.0",
-            "zip": "dist/spaceship-1.0.0.zip",
-            "sha256": "69fbfc3f6ea84dc5b86ee68ba74297b71aea41425b89295821763d81ef6333dc",
-            "size": 7413,
-            "standard": false
-        },
-        {
-            "slug": "trabis",
-            "name": "TRABİS",
-            "category": "Registrars",
-            "folder": "Trabis",
-            "version": "1.0.0",
-            "zip": "dist/trabis-1.0.0.zip",
-            "sha256": "55e083e6bc6e4695699f44eb007b8c816507fc69cb231d0a41a5bb7d33f9d04a",
-            "size": 7455,
-            "standard": false
-        },
-        {
-            "slug": "tucows",
-            "name": "Tucows",
-            "category": "Registrars",
-            "folder": "Tucows",
-            "version": "1.0.0",
-            "zip": "dist/tucows-1.0.0.zip",
-            "sha256": "2501660536c909d1b33e596ca6fdf6a57db9fbacdac3223e731b0621722b321b",
-            "size": 7415,
-            "standard": false
-        },
-        {
             "slug": "aapanel",
             "name": "aaPanel",
             "category": "Servers",
@@ -869,17 +319,6 @@
             "zip": "dist/aapanel-1.1.0.zip",
             "sha256": "a7b96d3c5bba19f029d24b73cabefdbf604c77d4a255a535022a4957f6122f8c",
             "size": 9288,
-            "standard": false
-        },
-        {
-            "slug": "cloudpanel",
-            "name": "CloudPanel",
-            "category": "Servers",
-            "folder": "CloudPanel",
-            "version": "1.0.0",
-            "zip": "dist/cloudpanel-1.0.0.zip",
-            "sha256": "b9f62d3e7809eebb9ec3b0fea30667a5dbfe60c717f95c86c576b5cd3c1acebd",
-            "size": 7271,
             "standard": false
         },
         {
@@ -913,17 +352,6 @@
             "zip": "dist/cyberpanel-1.1.0.zip",
             "sha256": "40243bebc7a5615bf252bf0d1c1d49f064fbbbf97d55bc74de1c1d5c6128cc77",
             "size": 9020,
-            "standard": false
-        },
-        {
-            "slug": "dell-idrac",
-            "name": "Dell iDRAC / IPMI / KVM",
-            "category": "Servers",
-            "folder": "DellIdrac",
-            "version": "1.4.2",
-            "zip": "dist/dell-idrac-1.4.2.zip",
-            "sha256": "e8778b2b2cb66479521a7f5628996cd55ed4427ad48a76c56fcae27401eff5ed",
-            "size": 7658,
             "standard": false
         },
         {
@@ -1004,17 +432,6 @@
             "standard": true
         },
         {
-            "slug": "proxmox-ve-datacenter",
-            "name": "Proxmox VE Datacenter",
-            "category": "Servers",
-            "folder": "ProxmoxVeDatacenter",
-            "version": "2.1.0",
-            "zip": "dist/proxmox-ve-datacenter-2.1.0.zip",
-            "sha256": "e96c0d1f408e6f0c052d0eebce9d98757c066f08035dd0ceb11c47a2577bb36e",
-            "size": 7626,
-            "standard": false
-        },
-        {
             "slug": "solusvm",
             "name": "SolusVM",
             "category": "Servers",
@@ -1023,39 +440,6 @@
             "zip": "dist/solusvm-1.1.0.zip",
             "sha256": "f07c358f1aa81844dd08c40da643b133d51753607b7d1fd307c4acb2ac9b60cd",
             "size": 9654,
-            "standard": false
-        },
-        {
-            "slug": "vmware-esxi",
-            "name": "VMware ESXi",
-            "category": "Servers",
-            "folder": "VmwareEsxi",
-            "version": "1.8.0",
-            "zip": "dist/vmware-esxi-1.8.0.zip",
-            "sha256": "723e6fc009f0f1db0e884e8e1ec76cd04686e3664245ee8a56e594f124d67cab",
-            "size": 7604,
-            "standard": false
-        },
-        {
-            "slug": "vmware-vcenter",
-            "name": "VMware vCenter",
-            "category": "Servers",
-            "folder": "VmwareVcenter",
-            "version": "1.0.0",
-            "zip": "dist/vmware-vcenter-1.0.0.zip",
-            "sha256": "35a203184c922082b079c3927902379d5ba236dc00d02118857ffc9b1a227c94",
-            "size": 7497,
-            "standard": false
-        },
-        {
-            "slug": "zpanel",
-            "name": "ZPanel",
-            "category": "Servers",
-            "folder": "Zpanel",
-            "version": "1.0.0",
-            "zip": "dist/zpanel-1.0.0.zip",
-            "sha256": "6b0433b6956cbce1980509d9655479b896c7edb74a90504c65b11879f513bc05",
-            "size": 7217,
             "standard": false
         },
         {
@@ -1079,94 +463,6 @@
             "sha256": "0adbb4f022499d7acb171d34eb3bdf4f299794e7359e98dac9b6972a6a071335",
             "size": 8531,
             "standard": true
-        },
-        {
-            "slug": "apple",
-            "name": "Apple",
-            "category": "SocialAuth",
-            "folder": "Apple",
-            "version": "1.0.0",
-            "zip": "dist/apple-1.0.0.zip",
-            "sha256": "626a958fb73808953ed4057727f4c3f2393c2070579275210b1bfa41ab9cc10c",
-            "size": 7285,
-            "standard": false
-        },
-        {
-            "slug": "google",
-            "name": "Google",
-            "category": "SocialAuth",
-            "folder": "Google",
-            "version": "1.0.0",
-            "zip": "dist/google-1.0.0.zip",
-            "sha256": "860e37ade726c5fbb886633f8f741d1766f3e27c77bb68000aec439a5329da57",
-            "size": 8878,
-            "standard": false
-        },
-        {
-            "slug": "microsoft",
-            "name": "Microsoft",
-            "category": "SocialAuth",
-            "folder": "Microsoft",
-            "version": "1.0.0",
-            "zip": "dist/microsoft-1.0.0.zip",
-            "sha256": "3e9f1e022ddcff8a020b56a0b63cabad0802c320b9ca7335d160ec51d8e9a5b5",
-            "size": 7346,
-            "standard": false
-        },
-        {
-            "slug": "backblaze-b2",
-            "name": "Backblaze B2",
-            "category": "Storage",
-            "folder": "BackblazeB2",
-            "version": "1.3.0",
-            "zip": "dist/backblaze-b2-1.3.0.zip",
-            "sha256": "d091e26cf1a1e40d5e7d51c4aba860b38bb59f7119c064a2fa9f43dc12f7aa66",
-            "size": 7485,
-            "standard": false
-        },
-        {
-            "slug": "local-backup",
-            "name": "Yerel Yedekleme",
-            "category": "Storage",
-            "folder": "LocalBackup",
-            "version": "1.0.0",
-            "zip": "dist/local-backup-1.0.0.zip",
-            "sha256": "f447b63f84960225942410b140a77dee2a0d9e7aff496ab8213df1633ebdbded",
-            "size": 7533,
-            "standard": false
-        },
-        {
-            "slug": "remote-backup",
-            "name": "Uzak FTP / SFTP Yedekleme",
-            "category": "Storage",
-            "folder": "RemoteBackup",
-            "version": "1.4.0",
-            "zip": "dist/remote-backup-1.4.0.zip",
-            "sha256": "e131d15c09d30a322957b3f2edee59f87d16979c1d0864b2e4844c7c959569e5",
-            "size": 7609,
-            "standard": false
-        },
-        {
-            "slug": "s3-storage",
-            "name": "S3 Depolama",
-            "category": "Storage",
-            "folder": "S3",
-            "version": "1.0.0",
-            "zip": "dist/s3-storage-1.0.0.zip",
-            "sha256": "dc1771f987f72f14332b9fe9a631a385a83e1314c8a5406a63a7b24a23b6369f",
-            "size": 7326,
-            "standard": false
-        },
-        {
-            "slug": "wasabi",
-            "name": "Wasabi Cloud Storage",
-            "category": "Storage",
-            "folder": "Wasabi",
-            "version": "1.2.1",
-            "zip": "dist/wasabi-1.2.1.zip",
-            "sha256": "1c3dfbd09d8695e3ebde63bb807702c1763b34cf15d6c0a25ef6121c099a3913",
-            "size": 7506,
-            "standard": false
         }
     ]
 }
