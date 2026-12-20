@@ -13,7 +13,7 @@
 
 Aşağıdaki bağlantılardan paketi elle de indirebilirsiniz (`.zip`). Elle indirdiğiniz paketi panelden **Modül Yükle** ile yükleyin.
 
-> **Durum sütunu:** *Hazır* = bağlayıcı yazıldı ve sahte-API testinden geçti (gerçek sağlayıcı hesabıyla henüz denenmedi); *Hazırlanıyor* = bağlayıcı henüz yazılmadı (etkinleştirilemez). **Standart** = BetaCP ile birlikte hazır gelir.
+> **Durum sütunu:** *Hazır* = bağlayıcı yazıldı ve sahte-API testinden geçti (gerçek sağlayıcı hesabıyla henüz denenmedi); *Yazıldı (denenmedi)* = bağlayıcı yazıldı, sahte-API testi ve gerçek hesap denemesi yapılmadı; *Hazırlanıyor* = bağlayıcı henüz yazılmadı (etkinleştirilemez). **Standart** = BetaCP ile birlikte hazır gelir.
 
 ## İçindekiler
 - [Ödeme Modülleri](#ödeme-modülleri) (27)
@@ -110,7 +110,7 @@ Hosting kontrol panelleri ile sanallaştırma/dedicated sunucu altyapılarında 
 | **Dell iDRAC / IPMI / KVM** | Dell iDRAC / IPMI / KVM üzerinde sanal/fiziksel sunucu oluşturma, açma-kapama, askıya alma ve silme işlemlerini otomatikleştirir. | 1.4.2 | Hazırlanıyor | [dell-idrac-1.4.2.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/dell-idrac-1.4.2.zip) |
 | **DirectAdmin** | DirectAdmin üzerinde hosting hesabı açma, askıya alma, açma, silme, paket ve şifre değiştirme. | 1.1.0 | Standart · Hazır | [directadmin-1.1.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/directadmin-1.1.0.zip) |
 | **FastPanel** | FastPanel sunucusunda hosting hesabı açma, askıya alma, devam ettirme ve silme işlemlerini siparişe bağlı olarak otomatik yapar. | 1.0.0 | Hazırlanıyor | [fastpanel-1.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/fastpanel-1.0.0.zip) |
-| **HestiaCP** | HestiaCP sunucusunda hosting hesabı açma, askıya alma, devam ettirme ve silme işlemlerini siparişe bağlı olarak otomatik yapar. | 1.0.0 | Hazırlanıyor | [hestiacp-1.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/hestiacp-1.0.0.zip) |
+| **HestiaCP** | HestiaCP üzerinde kullanıcı ve web alan adı açma, askıya alma, açma, silme, paket ve şifre değiştirme. | 1.1.0 | Yazıldı (denenmedi) | [hestiacp-1.1.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/hestiacp-1.1.0.zip) |
 | **Hetzner Robot / Cloud** | Hetzner Robot / Cloud üzerinde sanal/fiziksel sunucu oluşturma, açma-kapama, askıya alma ve silme işlemlerini otomatikleştirir. | 1.3.5 | Hazırlanıyor | [hetzner-1.3.5.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/hetzner-1.3.5.zip) |
 | **ISPConfig** | ISPConfig sunucusunda hosting hesabı açma, askıya alma, devam ettirme ve silme işlemlerini siparişe bağlı olarak otomatik yapar. | 1.0.0 | Hazırlanıyor | [ispconfig-1.0.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/ispconfig-1.0.0.zip) |
 | **Plesk** | Plesk üzerinde müşteri ve abonelik (hosting) açma, askıya alma, açma, silme, servis planı ve şifre değiştirme (REST API / CLI). | 1.1.0 | Standart · Hazır | [plesk-1.1.0.zip](https://github.com/betasoftyazilim/betacp/raw/main/dist/plesk-1.1.0.zip) |
