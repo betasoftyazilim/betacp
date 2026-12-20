@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T05:26:33+00:00",
+    "generated": "2026-12-20T05:37:52+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -304,10 +304,10 @@
             "name": "Coinbase Commerce",
             "category": "Payment",
             "folder": "CoinbaseCommerce",
-            "version": "1.0.0",
-            "zip": "dist/coinbase-commerce-1.0.0.zip",
-            "sha256": "c77465be6d409586f846cbbb342eae369cd517d368f50818cadb415b18171e14",
-            "size": 7554,
+            "version": "1.1.0",
+            "zip": "dist/coinbase-commerce-1.1.0.zip",
+            "sha256": "6876f86cc0e594e0a1043e8955fa3e1ff7a8fca998736f55998d2accdbe1f885",
+            "size": 10205,
             "standard": false
         },
         {
