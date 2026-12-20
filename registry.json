@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T07:59:46+00:00",
+    "generated": "2026-12-20T08:00:21+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -867,8 +867,8 @@
             "folder": "Aapanel",
             "version": "1.1.0",
             "zip": "dist/aapanel-1.1.0.zip",
-            "sha256": "d2a3b19b2abaa3f4127c526cf5ae9bf6deb48a998db7b8d30f4587831603e51d",
-            "size": 9315,
+            "sha256": "a7b96d3c5bba19f029d24b73cabefdbf604c77d4a255a535022a4957f6122f8c",
+            "size": 9288,
             "standard": false
         },
         {
@@ -889,8 +889,8 @@
             "folder": "Cpanel",
             "version": "1.1.0",
             "zip": "dist/cpanel-1.1.0.zip",
-            "sha256": "5b0d4633bf649e95b3b87ab10060b9bf2be5ef2db7656686658e09033ede1af5",
-            "size": 9072,
+            "sha256": "5bb9cb31a7b9dec20f1a22739bc01448a985a90e6454a2bd095ca08c67841359",
+            "size": 9048,
             "standard": true
         },
         {
@@ -900,8 +900,8 @@
             "folder": "Cwp",
             "version": "1.1.0",
             "zip": "dist/cwp-1.1.0.zip",
-            "sha256": "ddc34467af2fe99afd8cc4b1283b551fd71bdf9201c76726b9b7093445c2e6c4",
-            "size": 9124,
+            "sha256": "aaebd6386ac38b7aae69608c64056c61cb32ba3e79afbdd4e60f783c36070e07",
+            "size": 9098,
             "standard": false
         },
         {
@@ -911,8 +911,8 @@
             "folder": "Cyberpanel",
             "version": "1.1.0",
             "zip": "dist/cyberpanel-1.1.0.zip",
-            "sha256": "978bd72e42ee7912bbbbb39d228dd463b19969d845b26cd09e1c17a4038cc2a9",
-            "size": 9050,
+            "sha256": "40243bebc7a5615bf252bf0d1c1d49f064fbbbf97d55bc74de1c1d5c6128cc77",
+            "size": 9020,
             "standard": false
         },
         {
@@ -933,8 +933,8 @@
             "folder": "DirectAdmin",
             "version": "1.1.0",
             "zip": "dist/directadmin-1.1.0.zip",
-            "sha256": "1dfec8910fa6f6128003f7d183dbb724bb80800c4e282c09ce62b9c028eabd8c",
-            "size": 9364,
+            "sha256": "b0294428eb25ee3025d3edfa1a7ce190cd90a48f3f256164301531c8a78bfb07",
+            "size": 9343,
             "standard": true
         },
         {
@@ -944,8 +944,8 @@
             "folder": "Fastpanel",
             "version": "1.1.0",
             "zip": "dist/fastpanel-1.1.0.zip",
-            "sha256": "4f25cf87cbd315c15a9dc8f7b18e6c548f0a39a3bbbd606cc512b70ed32d8838",
-            "size": 9496,
+            "sha256": "18d2fb652b0d6d13ef45bedad61123c413761ce26c1d6d2375a791406deb23de",
+            "size": 9471,
             "standard": false
         },
         {
@@ -955,8 +955,8 @@
             "folder": "Hestiacp",
             "version": "1.1.0",
             "zip": "dist/hestiacp-1.1.0.zip",
-            "sha256": "ce4011c27fb742ea15b3d89ab1d30af745c10a0bfc9e114c3a2a95aa0e6b4721",
-            "size": 9296,
+            "sha256": "0db586bf5ec06784c6d197f7bc9031a23ce1f1fe6072e2ef1bad30ea31457607",
+            "size": 9268,
             "standard": false
         },
         {
@@ -977,8 +977,8 @@
             "folder": "Ispconfig",
             "version": "1.1.0",
             "zip": "dist/ispconfig-1.1.0.zip",
-            "sha256": "5c8f144028ac20f8c490360edc4b7447ddc280f0316ea16a951ccd82f5df4306",
-            "size": 9932,
+            "sha256": "f688c876ffc2cf78ee0ee9034f1fe8a10ea50ebcc177b20f339b637e84d914fa",
+            "size": 9900,
             "standard": false
         },
         {
@@ -988,8 +988,8 @@
             "folder": "Plesk",
             "version": "1.1.0",
             "zip": "dist/plesk-1.1.0.zip",
-            "sha256": "674f9cc5157b31bbebefa8c35264551bec56c982323f77e62a3170dd97d1c757",
-            "size": 10046,
+            "sha256": "f5e719af9248608e93f6752c828d0fcd2c234ba6111cfbfa81c596564c37383f",
+            "size": 10020,
             "standard": true
         },
         {
@@ -1021,8 +1021,8 @@
             "folder": "SolusVm",
             "version": "1.1.0",
             "zip": "dist/solusvm-1.1.0.zip",
-            "sha256": "907bc7c970138ef4a1c363822758b0db0d0d6dc00abfa609ae6971c0253a540c",
-            "size": 9688,
+            "sha256": "f07c358f1aa81844dd08c40da643b133d51753607b7d1fd307c4acb2ac9b60cd",
+            "size": 9654,
             "standard": false
         },
         {
