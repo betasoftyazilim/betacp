@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "generated": "2026-12-20T07:55:12+00:00",
+    "generated": "2026-12-20T07:56:06+00:00",
     "modules": [
         {
             "slug": "cloud-backup",
@@ -975,10 +975,10 @@
             "name": "ISPConfig",
             "category": "Servers",
             "folder": "Ispconfig",
-            "version": "1.0.0",
-            "zip": "dist/ispconfig-1.0.0.zip",
-            "sha256": "5e271c2f3a5c701a5a13d42d73bc92a9c2ce910bca033f5f120f3c1e04bd2651",
-            "size": 7542,
+            "version": "1.1.0",
+            "zip": "dist/ispconfig-1.1.0.zip",
+            "sha256": "5c8f144028ac20f8c490360edc4b7447ddc280f0316ea16a951ccd82f5df4306",
+            "size": 9932,
             "standard": false
         },
         {
